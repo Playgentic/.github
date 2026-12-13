@@ -6,19 +6,19 @@
 
 <p align="center">
   <b>Agent-first test automation for Playwright.</b><br />
-  Agents that explore your app, write tests the way your team would, and audit their own work.
+  Agents that explore your app, write tests in a playgentic way, and audit their own work.
 </p>
 
 ---
 
-## What we build
+## Repos
 
 | Project | What it is |
 | --- | --- |
 | [**playgentic-agents**](https://github.com/Playgentic/playgentic-agents) | One plugin for **Claude Code**, **GitHub Copilot** and **Codex** that writes and heals Playwright tests in any repo, plain Playwright or playwright-bdd, greenfield or brownfield. |
 | [**playgentic**](https://github.com/Playgentic/playgentic) · [npm](https://www.npmjs.com/package/playgentic) | Scaffolds an opinionated Playwright-BDD suite: docstringed steps, page objects, a generated suite wiki, lint gates and CI. It wires up the agents in the same command. |
 
-The two work separately or together. The plugin learns any suite's conventions. The scaffold gives it a suite with conventions worth learning.
+The two work separately or together. The plugin learns any suite's conventions. The scaffold gives it a suite with playgentic's opinionated agent-first conventions.
 
 ## Quick start
 
